@@ -7,8 +7,9 @@
 
 #### 💻 Linguagens de Programação 
 ![C#](https://img.shields.io/badge/c%23-333333?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=for-the-badge&logo=JavaScript&logoColor=#e6b706)
 ![Typescript](https://img.shields.io/badge/-Typescript-333333?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=for-the-badge&logo=JavaScript&logoColor=#e6b706)
+
 
 #### ⚙️ Frameworks e Bibliotecas
 ![.NET](https://img.shields.io/badge/-.NET-333333?style=for-the-badge&logo=dotnet&logoColor=white)
